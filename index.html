@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Математика: 2-4 класс</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Математика для школьников 🧮</h1>
+        <p>Выбери свой класс и решай задачки!</p>
+    </header>
+
+    <main>
+        <section class="grade-selector">
+            <button class="grade-btn active" data-grade="2">2 класс</button>
+            <button class="grade-btn" data-grade="3">3 класс</button>
+            <button class="grade-btn" data-grade="4">4 класс</button>
+        </section>
+
+        <section class="task-container">
+            <div class="task-box">
+                <h2 id="question">Нажми кнопку, чтобы начать</h2>
+                <div class="input-area">
+                    <input type="number" id="answer" placeholder="Твой ответ" autocomplete="off">
+                    <button id="check-btn">Проверить</button>
+                </div>
+                <div id="feedback" class="feedback"></div>
+            </div>
+
+            <button id="next-btn" class="hidden">Следующая задачка ➔</button>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
